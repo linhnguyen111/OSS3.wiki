@@ -4,8 +4,9 @@
 </Summary>
 <Summary>
    But I have to admit, tasks lists are my favorite:
-   # [checkbox:checked] This is a complete item
-   This is an incomplete item
+    <ul><li>[x] This is a complete item</li>
+        <li>[ ] This is an incomplete item</li>
+    </ul>
    When you include a task list in the first comment of Issue, you will see a helpful progress bar in your list of issues. It works in Pull Requests, too!
 </Summary>
 <Summary>
